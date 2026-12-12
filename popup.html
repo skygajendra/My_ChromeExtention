@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FocusGuard</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>FocusGuard</h1>
+
+    <input type="text" id="website" placeholder="Enter website e.g youtube.com">
+
+    <button id="addWebsite">Add Website</button>
+
+    <textarea id="allowedUrl" placeholder="Allowed specific URL"></textarea>
+
+    <input type="number" id="minutes" placeholder="Focus minutes">
+
+    <button id="startFocus">Start Focus Session</button>
+
+    <div class="timer">
+      <h2 id="timeLeft">00:00</h2>
+    </div>
+
+    <ul id="websiteList"></ul>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
